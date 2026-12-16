@@ -10,18 +10,21 @@
   <a href="https://github.com/daniel-medin/home-assistant-shoppingtajm/actions/workflows/hassfest.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/daniel-medin/home-assistant-shoppingtajm/hassfest.yml?branch=main&label=hassfest&style=for-the-badge" alt="Home Assistant Validation">
   </a>
-  <a href="https://github.com/hacs/integration">
-    <img src="https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge" alt="HACS Custom">
+  <a href="https://www.home-assistant.io/integrations/marketplace/">
+    <img src="https://img.shields.io/badge/Home%20Assistant-Marketplace-blue.svg?style=for-the-badge" alt="Home Assistant Marketplace">
   </a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/daniel-medin/home-assistant-shoppingtajm/main/custom_components/shoppingtajm/brand/logo_readme.png" alt="Shoppingtajm logo" width="720">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="custom_components/shoppingtajm/brand/dark_logo.png">
+    <img src="custom_components/shoppingtajm/brand/logo_readme.png" alt="Shoppingtajm logo" width="720">
+  </picture>
 </p>
 
 Custom Home Assistant integration for [Shoppingtajm](https://shoppingtajm.se), a Swedish shopping list app.
 
-The integration is built for HACS and uses the Shoppingtajm REST API with Personal Access Token authentication.
+The integration is available in Home Assistant Marketplace and uses the Shoppingtajm REST API with Personal Access Token authentication.
 
 ## Features
 
@@ -36,21 +39,15 @@ The integration is built for HACS and uses the Shoppingtajm REST API with Person
 - Config entry migration hook
 - HACS, Ruff, MyPy, HACS validation, and hassfest workflow files
 
-## Installation Through HACS Custom Repository
+## Installation
 
-1. Open HACS in Home Assistant.
-2. Go to **Integrations**.
-3. Choose **Custom repositories** from the menu.
-4. Add:
+1. In Home Assistant 2026.11 or later, open **Marketplace** and search for **Shoppingtajm**.
+2. Install the integration and restart Home Assistant.
+3. Add **Shoppingtajm** under **Settings → Devices & services → Add integration**.
 
-   ```text
-   https://github.com/daniel-medin/home-assistant-shoppingtajm
-   ```
-
-5. Select category **Integration**.
-6. Install **Shoppingtajm**.
-7. Restart Home Assistant.
-8. In Home Assistant, add the **Shoppingtajm** integration from **Settings -> Devices & services -> Add integration**.
+On earlier Home Assistant versions with HACS, search for **Shoppingtajm** under
+**HACS → Integrations**. Existing Marketplace installations receive new releases
+under **Settings → Updates**.
 
 ## Add Shoppingtajm
 
@@ -94,7 +91,7 @@ This repository includes brand assets under `brand/` for HACS and an optional cu
 Register the card resource:
 
 ```text
-/shoppingtajm_static/shoppingtajm-card.js?v=0.1.16
+/shoppingtajm_static/shoppingtajm-card.js?v=0.1.17
 ```
 
 Use resource type:
